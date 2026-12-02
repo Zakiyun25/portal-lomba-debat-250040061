@@ -206,6 +206,18 @@ formDaftar.addEventListener("submit", (e) => {
   pesanForm.style.color = "#15803d";
 });
 
+const btnResetTim = document.getElementById("btnResetTim");
+if (btnResetTim) {
+  btnResetTim.addEventListener("click", () => {
+    localStorage.setItem(KEY_TIM, JSON.stringify(dataAwalTim));
+    const dataBaru = ambilDataTim();
+    renderTabelTim(dataBaru);
+    renderPanelPeserta();
+    pesanForm.textContent = "Data tim dikembalikan ke data awal.";
+    pesanForm.style.color = "#1f2937";
+  });
+}
+
 // Simulasi proses login asinkron dengan async/await
 function prosesLoginDummy(email, pass) {
   return new Promise((resolve, reject) => {
