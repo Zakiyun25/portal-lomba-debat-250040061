@@ -4,7 +4,7 @@ Tugas mata kuliah Pengembangan Web Sisi Klien untuk membuat portal informasi dan
 
 ## Identitas
 - Nama: Zakiyun Alby
-- NIM: 250040061
+- NIM: 240040145
 - Kelas: CA254
 - Variasi: Lomba debat (form mencatat nama tim dan peran anggota, lalu data pendaftar tampil di tabel yang memuat nama tim)[cite: 8]
 
@@ -37,4 +37,6 @@ Catatan: Akun, token, dan penyimpanan data di proyek ini cuma simulasi di browse
 - **HTTP/HTTPS:** Aturan komunikasi untuk bertukar data antara client dan server di web. HTTPS menambahkan enkripsi agar data lebih aman dibanding HTTP biasa.
 - **DNS:** Sistem yang menerjemahkan nama domain (seperti `github.com` atau `github.io`) menjadi alamat IP server supaya browser tahu tujuan koneksinya.
 - **Hosting:** Tempat menyimpan dan menjalankan file situs web agar bisa diakses lewat internet. Pada tugas ini situs di-hosting menggunakan GitHub Pages[cite: 2].
-- **CORS:** Mekanisme keamanan di browser yang mengatur apakah suatu halaman web dari origin tertentu diizinkan mengakses sumber daya dari origin lain.
+- **CORS:** Mekanisme keamanan di browser yang mengatur apakah suatu halaman web dari origin tertentu diizinkan mengakses sumber daya dari origin lain.git add README.md
+git commit -m "tambah README identitas, panduan, dan penjelasan konsep web"
+git push
