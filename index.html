@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lomba Debat Kampus</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <div>
+        <h2>Lomba Debat Kampus</h2>
+        <p>Info kegiatan dan pendaftaran tim</p>
+      </div>
+      <nav>
+        <ul class="nav">
+          <li><a href="#info">Info</a></li>
+          <li><a href="#jadwal">Jadwal</a></li>
+          <li><a href="#daftar">Daftar</a></li>
+          <li><a href="#login">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="info" class="blok">
+      <div class="wrap dua-kolom">
+        <div>
+          <h1>Lomba Debat Kampus 2026</h1>
+          <p>
+            Kegiatan lomba debat untuk mahasiswa dan umum. Tiap tim isinya 3 orang dengan pembagian peran pembicara di sesi debat.
+          </p>
+          <p>
+            Mosi yang dibahas seputar topik kampus, perkembangan teknologi, dan masalah sosial di sekitar kita.
+          </p>
+          <a href="#daftar" class="btn">Daftar Tim</a>
+        </div>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80"
+            alt="Suasana diskusi di kampus"
+          />
+          <figcaption>Suasana diskusi dan penyampaian pendapat di kampus.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="jadwal" class="blok bg-muda">
+      <div class="wrap">
+        <h2>Jadwal &amp; Lokasi</h2>
+        <div class="tiga-kolom">
+          <article class="box">
+            <h3>Penyisihan</h3>
+            <p>18 Desember 2026, jam 09.00 - 15.00 WITA</p>
+            <p>Auditorium Lt. 2</p>
+          </article>
+          <article class="box">
+            <h3>Semifinal</h3>
+            <p>19 Desember 2026, jam 09.30 - 13.00 WITA</p>
+            <p>Ruang Sidang B</p>
+          </article>
+          <article class="box">
+            <h3>Final</h3>
+            <p>19 Desember 2026, jam 14.30 - 17.00 WITA</p>
+            <p>Aula Utama</p>
+          </article>
+        </div>
+
+        <div class="box jarak-atas">
+          <p>Audio pengantar singkat:</p>
+          <audio controls preload="none">
+            <source src="pengantar.mp3" type="audio/mpeg" />
+            Browser tidak mendukung audio.
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <section id="daftar" class="blok">
+      <div class="wrap">
+        <h2>Pendaftaran Tim</h2>
+        <div class="dua-kolom">
+          <form id="formDaftar" class="box" novalidate>
+            <div class="field">
+              <label for="namaTim">Nama Tim</label>
+              <input type="text" id="namaTim" placeholder="Contoh: Tim Garuda" />
+              <small class="error" id="errTim"></small>
+            </div>
+
+            <div class="field">
+              <label for="emailTim">Email Kontak</label>
+              <input type="email" id="emailTim" placeholder="tim@email.com" />
+              <small class="error" id="errEmail"></small>
+            </div>
+
+            <div class="field">
+              <label for="hpTim">No HP / WA</label>
+              <input type="tel" id="hpTim" placeholder="081234567890" />
+              <small class="error" id="errHp"></small>
+            </div>
+
+            <div class="field">
+              <label>Peran Anggota Tim</label>
+              <input type="text" id="anggota1" placeholder="Pembicara 1 (Pembuka)" />
+              <input type="text" id="anggota2" placeholder="Pembicara 2 (Pengembang)" class="jarak-kecil" />
+              <input type="text" id="anggota3" placeholder="Pembicara 3 (Penutup)" class="jarak-kecil" />
+              <small class="error" id="errAnggota"></small>
+            </div>
+
+            <div class="field">
+              <label><input type="checkbox" id="setuju" /> Saya setuju dengan aturan lomba</label>
+              <small class="error" id="errSetuju"></small>
+            </div>
+
+            <button type="submit" class="btn">Kirim Pendaftaran</button>
+            <p id="pesanForm" class="info-msg"></p>
+          </form>
+
+          <div class="box">
+            <h3>Daftar Tim</h3>
+            <div class="tabel-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Nama Tim</th>
+                    <th>Peran Anggota</th>
+                    <th>Kontak</th>
+                  </tr>
+                </thead>
+                <tbody id="tabelTim"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="login" class="blok bg-muda">
+      <div class="wrap">
+        <h2>Login Peserta</h2>
+        <div class="dua-kolom">
+          <form id="formLogin" class="box" novalidate>
+            <p class="kecil">Akun demo: <b>peserta@kampus.ac.id</b> / <b>debat2026</b></p>
+            <div class="field">
+              <label for="userEmail">Email</label>
+              <input type="email" id="userEmail" value="peserta@kampus.ac.id" />
+            </div>
+            <div class="field">
+              <label for="userPass">Password</label>
+              <input type="password" id="userPass" value="debat2026" />
+            </div>
+            <small class="error" id="errLogin"></small>
+            <button type="submit" id="btnLogin" class="btn">Login</button>
+          </form>
+
+          <div class="box" id="panelPeserta"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-isi">
+      <p>Lomba Debat Kampus - Tugas Pengembangan Web Sisi Klien</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
